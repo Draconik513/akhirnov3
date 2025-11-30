@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cake Birthday Just For Uu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="birthday-confetti"></div>
+    <div class="pink-dots"></div>
+    <div class="container">
+      <div class="cake-container">
+        <h1 class="title">
+          🎉 HAPPY BIRTHDAY 🎉 <br> <span class="name">Honey</span>! 🎉
+        </h1>
+        <p class="instruction">
+          Make a wish and blow the candle 🎂 (use your voice!)
+        </p>
+        <div class="cake">
+          <div class="layer layer-bottom"></div>
+          <div class="layer layer-middle"></div>
+          <div class="layer layer-top"></div>
+          <div class="icing"></div>
+          <div class="candle-container">
+              <div class="flame" id="flame"></div>
+               <div class="stick"></div>
+              <div class="fire-particles" id="fireParticles"></div>
+              <div class="smoke-puff" id="smokePuff"></div>
+            </div>
+          </div>
+        </div>
+        <div class="message" id="wishMessage" class="hidden">
+          Selamat bertambah usia dan sehat selalu ya sayang!
+        </div>
+        <div class="mic-status" id="micStatus"></div>
+        
+        <!-- Tombol untuk membuka surat cinta (akan muncul setelah lilin padam) -->
+        <button id="loveLetterBtn" class="love-letter-btn hidden">💌 Baca Surat Cintaku</button>
+      </div>
+    </div>
+    
+    <!-- Modal untuk surat cinta -->
+    <div id="loveLetterModal" class="modal hidden">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Untuk Sayangku</h2>
+        <div class="letter-content">
+      <p>Happy birthday luvv 🎂🤍. Honestly, our relationship hasn't always been easy...sometimes there are misunderstandings, sometimes you and I are both stubborn. But I'm so grateful that, despite all the small dramas, we've still chosen to stick it out until now.</p>
+
+<p>I just wanna make you the happiest you've ever been 🥰. I want to make you feel safe 👩‍❤️‍👨 and loved 💗 and comforted. I want you to know that you can come to me when you're not ok, when your eyes are filled with tears 🥺 and I'll hold you til you're a little more ok☺️. I'm always here for you. I love you at your best and at your worst.</p>
+
+<p>Don't listen to other people's words that have brought you down, you will be served by the right person. Stay confident and be yourself, you can change but change for the better, okay?</p>
+
+<p>We had our share of ups and downs, well a lot of them, but we never gave up on each other and how much I appreciate you for everything that you've done for me!! 😘 Thank youu for always choosing me, even though we are not perfect, we are still us.</p>
+
+<p>Lovv uuu so much bebii today, tomorrow and forever 👉🏻👈🏻😘 Sorry yaa kalau cuman bisa kasi kata-kata gituu ehehhehehe.</p>
+
+
+        </div>
+      </div>
+    </div>
+    
+    <audio id="birthdaySong" src="happybirthday.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
